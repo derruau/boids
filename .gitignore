@@ -1,0 +1,4 @@
+*.o
+boids
+cmake_install.cmake
+bin
